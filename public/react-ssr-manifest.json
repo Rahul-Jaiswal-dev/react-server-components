@@ -1,0 +1,16 @@
+{
+  "./src/Counter.js": {
+    "*": {
+      "specifier": "file:///D:/react-server-components/src/Counter.js",
+      "name": "*"
+    },
+    "": {
+      "specifier": "file:///D:/react-server-components/src/Counter.js",
+      "name": ""
+    },
+    "Counter": {
+      "specifier": "file:///D:/react-server-components/src/Counter.js",
+      "name": "Counter"
+    }
+  }
+}

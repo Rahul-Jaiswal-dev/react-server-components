@@ -1,0 +1,23 @@
+{
+  "file:///D:/react-server-components/src/Counter.js": {
+    "id": "./src/Counter.js",
+    "chunks": [
+      "client0"
+    ],
+    "name": "*"
+  },
+  "file:///D:/react-server-components/src/Counter.js#": {
+    "id": "./src/Counter.js",
+    "chunks": [
+      "client0"
+    ],
+    "name": ""
+  },
+  "file:///D:/react-server-components/src/Counter.js#Counter": {
+    "id": "./src/Counter.js",
+    "chunks": [
+      "client0"
+    ],
+    "name": "Counter"
+  }
+}

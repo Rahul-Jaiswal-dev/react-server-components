@@ -20,6 +20,7 @@ __webpack_require__.r(__webpack_exports__);
 
 function Counter() {
   const [count, setCount] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(0);
+  console.log('Count:', count);
   const increment = () => {
     setCount(count + 1);
   };

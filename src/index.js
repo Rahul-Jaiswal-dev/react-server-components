@@ -20,7 +20,7 @@ function Root() {
 // 4:I{"id":"./src/Counter.js","chunks":["client0"],"name":"Counter"}
 // 1:["$","div",null,{"className":"main","children":[["$","$2",null,{"fallback":["$","div",null,{"children":"loading..."}],"children":"$L3"}],["$","$L4",null,{}]]}]
 // 3:[["$","div",null,{"children":["Before: ","Mon, 14 Dec 2026 11:30:20 GMT"]}],["$","div",null,{"children":["After: ","Mon, 14 Dec 2026 11:30:21 GMT"]}]]
-//   }
+  }
 
   return (
     <>

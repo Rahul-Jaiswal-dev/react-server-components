@@ -43018,6 +43018,8 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var react_dom_client__WEBPACK_IMPORTED_MODULE_2__ = __webpack_require__(/*! react-dom/client */ "./node_modules/react-dom/client.js");
 /* harmony import */ var react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__ = __webpack_require__(/*! react/jsx-runtime */ "./node_modules/react/jsx-runtime.js");
 
+// createFromFetch is a React Server Components (RSC) client API used to 
+// consume a React Server Components (Flight) response returned by fetch().
 
 
 
@@ -43030,7 +43032,14 @@ function Root() {
   if (!content) {
     content = (0,react_server_dom_webpack_client__WEBPACK_IMPORTED_MODULE_1__.createFromFetch)(fetch("/react"));
     cache.set("home", content);
+    // rsc data(RSC payload)
+    // 0:"$L1"
+    // 2:"$Sreact.suspense"
+    // 4:I{"id":"./src/Counter.js","chunks":["client0"],"name":"Counter"}
+    // 1:["$","div",null,{"className":"main","children":[["$","$2",null,{"fallback":["$","div",null,{"children":"loading..."}],"children":"$L3"}],["$","$L4",null,{}]]}]
+    // 3:[["$","div",null,{"children":["Before: ","Mon, 14 Dec 2026 11:30:20 GMT"]}],["$","div",null,{"children":["After: ","Mon, 14 Dec 2026 11:30:21 GMT"]}]]
   }
+
   return /*#__PURE__*/(0,react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.jsx)(react_jsx_runtime__WEBPACK_IMPORTED_MODULE_3__.Fragment, {
     children: (0,react__WEBPACK_IMPORTED_MODULE_0__.use)(content)
   });

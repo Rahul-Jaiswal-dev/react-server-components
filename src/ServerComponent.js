@@ -7,6 +7,7 @@ export async function ServerComponent() {
   });
 
   const afterTime = new Date();
+  console.log('Before Time:', beforeTime);
   return (
     <>
       <div>Before: {beforeTime.toUTCString()}</div>

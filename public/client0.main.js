@@ -17,6 +17,8 @@ __webpack_require__.r(__webpack_exports__);
 "use client";
 
 
+// in thi example, client component is not at all executed at server
+// rsc contains url of js bundle for the client component
 
 function Counter() {
   const [count, setCount] = (0,react__WEBPACK_IMPORTED_MODULE_0__.useState)(0);

@@ -1,6 +1,12 @@
+// import { use } from "react";
+// // createFromFetch is a React Server Components (RSC) client API used to 
+// // consume a React Server Components (Flight) response returned by fetch().
+// import { createFromFetch } from "react-server-dom-webpack/client";
+import { createRoot } from "react-dom/client";
 import {
   createFromReadableStream
 } from 'react-server-dom-webpack/client';
+
 
 import { createRoot } from 'react-dom/client';
 
